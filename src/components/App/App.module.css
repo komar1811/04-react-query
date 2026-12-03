@@ -32,3 +32,8 @@
   color: white;
   font-weight: bold;
 }
+
+.pagination a {
+  color: inherit;
+  text-decoration: none;
+}

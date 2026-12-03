@@ -1,28 +1,14 @@
 .header {
-  background-color: #fff;
   border-bottom: 1px solid #e5e5e5;
   padding: 16px 0;
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
   padding: 0 16px;
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-.link {
-  color: #0a66c2;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.link:hover {
-  text-decoration: underline;
+  justify-content: flex-end;
 }
 
 .form {
@@ -34,8 +20,8 @@
   padding: 8px 12px;
   border: 1px solid #ccc;
   border-radius: 4px;
-  font-size: 14px;
-  min-width: 220px;
+  font-size: 16px;
+  width: 220px;
 }
 
 .input:focus {
@@ -50,9 +36,5 @@
   border: none;
   border-radius: 4px;
   cursor: pointer;
-  font-size: 14px;
-}
-
-.button:hover {
-  background-color: #084e96;
+  font-size: 16px;
 }
